@@ -1,0 +1,15 @@
+# Render reads this file automatically when you connect the repo.
+# It sets up the web service with no manual config.
+services:
+  - type: web
+    name: solana-token-safety-api
+    runtime: node
+    plan: starter            # ~$7/mo, always-on. Use "free" to test (sleeps when idle).
+    buildCommand: npm install --omit=dev
+    startCommand: node src/server.js
+    healthCheckPath: /health
+    envVars:
+      - key: SOLANA_RPC_URL
+        value: https://api.mainnet-beta.solana.com
+      - key: RAPIDAPI_PROXY_SECRET
+        sync: false          # you paste this in the dashboard after listing on RapidAPI

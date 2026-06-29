@@ -1,0 +1,18 @@
+{
+  "name": "solana-token-safety-api",
+  "version": "1.0.0",
+  "description": "Solana token safety / rug-check API, ready to list on RapidAPI (fiat payouts).",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "express": "^4.21.2"
+  }
+}
